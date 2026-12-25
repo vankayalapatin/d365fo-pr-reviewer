@@ -149,4 +149,4 @@ Found a wrong or missing effect? Open an issue with a small example of the XML b
 
 ---
 
-Not affiliated with Microsoft or GitHub.
+[MIT licence](LICENSE). Not affiliated with Microsoft or GitHub.
