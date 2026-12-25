@@ -1,0 +1,10 @@
+{
+  "name": "d365fo-pr-reviewer",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Makes Dynamics 365 Finance & Operations (D365 F&O) pull requests readable. Plain code, no AI, no packages.",
+  "type": "module",
+  "bin": { "d365fo-pr-reviewer": "analyze.js" },
+  "scripts": { "test": "node --test \"test/*.test.js\"" },
+  "engines": { "node": ">=22" }
+}
